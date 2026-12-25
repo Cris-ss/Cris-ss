@@ -1,29 +1,21 @@
-### Hi, I'm Cristian 👋
+### Olá, eu sou o Cristian 👋
 
-Focused on backend development, APIs, and software testing. Currently deep in reverse engineering binary analysis, memory structures, and protocol reversing.
+Desenvolvedor júnior de backend e full stack, formado em Análise e Desenvolvimento de Sistemas (CEUB). Trabalho com **Java/Spring Boot** e **Python/FastAPI** e dou atenção especial a testes.
 
-- 🎓 Systems Analysis and Development (CEUB)
-- 💻 Backend, APIs, and automated testing
-- 🔍 Reverse engineering binary analysis & protocol reversing
+📍 Brasília, DF · aberto a vagas remotas ou em Brasília
 
-**Languages & Frameworks:**
+### Projetos
 
+- **[sales-engine](https://github.com/Cris-ss/sales-engine)**: sistema de prospecção B2B com API em Python/FastAPI, PostgreSQL, interface em React + TypeScript e gateway de WhatsApp em Node.js.
+- **[Pet Adota](https://github.com/Cris-ss/pet-adota-sistema-web)**: API REST e interface web para adoção de animais, em Java 17 e Spring Boot.
+- **[PoENavi PT](https://github.com/Cris-ss/poenavi-pt)**: versão em português de um guia para Path of Exile, em Python, com testes automatizados e CI.
+- **[MyTasks](https://github.com/Cris-ss/MyTasks)**: app Android de tarefas com lembretes, em Kotlin.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![Ghidra](https://img.shields.io/badge/-Ghidra-6B0000?style=flat-square)
-![x64dbg](https://img.shields.io/badge/-x64dbg-000000?style=flat-square)
-![IDA](https://img.shields.io/badge/-IDA-2C2C2C?style=flat-square)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+### Tecnologias
 
+**Backend:** Java, Spring Boot, Python, FastAPI, Node.js
+**Frontend:** React, TypeScript, JavaScript
+**Banco de dados:** PostgreSQL, SQL
+**Ferramentas:** Docker, Git, GitHub Actions, JUnit, pytest
 
-
----
-
+Nas horas vagas, estudo engenharia reversa (Ghidra, x64dbg).
